@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# قهوة | Qahwa
+# موكارا | Mokara
 
 ثيم دافئ لمتاجر القهوة المختصة والتمور على منصة سلة.
 
@@ -79,7 +79,7 @@ MIT. الثيم مبني على [Raed React](https://github.com/SallaApp/theme-r
 
 ---
 
-# Qahwa (قهوة)
+# Mokara (موكارا)
 
 A warm Salla theme for specialty coffee and dates stores.
 

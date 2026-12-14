@@ -82,7 +82,7 @@ registerHomeComponents({
   'slider-products-with-header': SliderProductsWithHeader,
   'enhanced-square-banners': EnhancedSquareBanners,
   blog: Blog,
-  // The Qahwa theme's own block (twilight.json `home.qahwa-hero`).
+  // The Mokara theme's own block (twilight.json `home.qahwa-hero`).
   'qahwa-hero': QahwaHero,
 });
 
