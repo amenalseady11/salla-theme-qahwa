@@ -1,0 +1,27 @@
+:root{--bg:#f7f1e8;--surface:#fffaf3;--alt:#efe6d9;--text:#2b1a10;--muted:#7d6a5c;--line:#e6dccd;--primary:#6b3a1f;--on-primary:#ffffff;--accent:#a0522d;--product-bg:#f1e6d6;--footer-bg:#efe6d9;--radius:20px;--radius-lg:28px;--font-head:'Almarai';--font-body:'Almarai';color-scheme:light}
+/* Qahwa: warm cream, round shapes, friendly type */
+.announce{background:var(--primary)}
+.logo{color:var(--primary)}
+.card{padding:8px;border-radius:var(--radius-lg)}
+.card__media{border-radius:var(--radius)}
+.card__add{margin:0 6px 6px}
+.badge{top:16px;inset-inline-start:16px;background:var(--accent)}
+.cat{border-radius:999px;min-height:64px;background:var(--surface)}
+.tab{background:var(--surface)}
+.hero{padding:48px 0}
+.hero__inner{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.hero__media{position:relative;max-width:420px;margin-inline:auto;width:100%}
+.hero__media img{aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 12px var(--surface),0 0 0 13px var(--line)}
+.hero__badge{position:absolute;bottom:24px;inset-inline-start:-6px;background:var(--accent);color:#fff;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700}
+.hero__eyebrow{color:var(--accent);font-weight:700;margin-bottom:8px}
+.hero__title{font-size:clamp(30px,4.6vw,54px);font-weight:800;margin-bottom:14px}
+.hero__desc{color:var(--muted);font-size:17px;margin-bottom:24px;max-width:540px}
+.hero__perks{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.hero__perks li{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border-radius:var(--radius);padding:14px}
+.hero__perks svg{width:22px;height:22px;color:var(--accent);flex:none}
+.hero__perks strong{display:block;font-size:14px}
+.hero__perks span{font-size:12px;color:var(--muted)}
+@media (max-width:860px){.hero__inner{grid-template-columns:1fr}.hero__perks{grid-template-columns:1fr}.hero__media{max-width:300px}}
+.promo{background:var(--primary);color:#fff;border:0}
+.promo p{color:rgb(255 255 255 / .8)}
+.promo .btn{background:#fff;color:var(--primary)}

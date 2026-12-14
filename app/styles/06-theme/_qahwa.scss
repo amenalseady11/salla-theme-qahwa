@@ -1,0 +1,88 @@
+/*
+ * Qahwa (قهوة) — what this theme changes on top of Raed's styles.
+ * Imported last from app/styles/app.scss, so equal selectors here win.
+ * Colours come from the tokens in 01-settings/global.scss (they follow the
+ * merchant's colour scheme and dark mode); the store colour is `primary`.
+ */
+
+:root {
+  --theme-accent: #a0522d;
+}
+
+/* The theme's button: home blocks of this theme use it for their call to action. */
+.theme-btn {
+  @apply inline-flex items-center justify-center gap-2 bg-primary px-7 py-3 text-sm font-bold text-primary-reverse transition-opacity hover:opacity-90;
+  border-radius: var(--s-radius);
+}
+
+/* Warm and rounded: soft surfaces, generous corners. */
+.s-block__title h2 {
+  @apply text-2xl font-extrabold;
+}
+
+.s-product-card-entry {
+  @apply shadow-none;
+  border: 1px solid rgb(var(--theme-line));
+}
+
+.s-product-card-image {
+  @apply m-2 overflow-hidden rounded;
+}
+
+/* The roastery front (home.qahwa-hero). */
+.qahwa-hero {
+  @apply py-10 lg:py-16;
+}
+
+.qahwa-hero__inner {
+  @apply grid items-center gap-10 lg:grid-cols-2;
+}
+
+.qahwa-hero__media {
+  @apply relative mx-auto w-full max-w-sm;
+
+  img {
+    @apply aspect-square w-full rounded-full object-cover;
+    box-shadow: 0 0 0 10px rgb(var(--theme-surface)), 0 0 0 11px rgb(var(--theme-line));
+  }
+}
+
+.qahwa-hero__badge {
+  @apply absolute bottom-6 rounded-full px-4 py-2 text-xs font-bold text-white;
+  inset-inline-start: -8px;
+  background: var(--theme-accent);
+}
+
+.qahwa-hero__eyebrow {
+  @apply mb-2 text-sm font-bold;
+  color: var(--theme-accent);
+}
+
+.qahwa-hero__title {
+  @apply mb-4 text-3xl font-extrabold leading-snug text-main lg:text-5xl;
+}
+
+.qahwa-hero__desc {
+  @apply mb-6 max-w-lg text-base leading-8 text-muted;
+}
+
+.qahwa-hero__perks {
+  @apply mt-8 grid gap-3 sm:grid-cols-3;
+
+  li {
+    @apply flex items-start gap-3 rounded bg-surface p-4;
+  }
+
+  i {
+    @apply text-xl;
+    color: var(--theme-accent);
+  }
+
+  strong {
+    @apply block text-sm font-bold text-main;
+  }
+
+  span {
+    @apply text-xs text-muted;
+  }
+}
